@@ -1,0 +1,302 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial,Helvetica,sans-serif;
+}
+
+body{
+background:#faf8f5;
+color:#333;
+line-height:1.6;
+}
+
+/* Navigation */
+
+nav{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:20px 80px;
+position:absolute;
+width:100%;
+z-index:10;
+}
+
+.logo{
+font-size:32px;
+font-weight:bold;
+color:#fff;
+}
+
+nav ul{
+display:flex;
+list-style:none;
+}
+
+nav ul li{
+margin-left:30px;
+}
+
+nav ul li a{
+text-decoration:none;
+color:white;
+font-weight:bold;
+transition:.3s;
+}
+
+nav ul li a:hover{
+color:#d4af37;
+}
+
+/* Hero */
+
+.hero{
+height:100vh;
+background:
+linear-gradient(rgba(0,0,0,.55),rgba(0,0,0,.55)),
+url("https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?w=1600") center/cover;
+display:flex;
+justify-content:center;
+align-items:center;
+text-align:center;
+}
+
+.hero-content h1{
+font-size:65px;
+color:white;
+}
+
+.hero-content p{
+font-size:22px;
+margin:20px 0;
+color:white;
+}
+
+.btn{
+display:inline-block;
+padding:15px 35px;
+background:#d4af37;
+color:white;
+text-decoration:none;
+border-radius:30px;
+font-weight:bold;
+transition:.3s;
+}
+
+.btn:hover{
+background:white;
+color:#333;
+}
+
+/* About */
+
+.about{
+padding:80px 10%;
+}
+
+.container{
+display:flex;
+align-items:center;
+justify-content:space-between;
+gap:50px;
+flex-wrap:wrap;
+}
+
+.about-text{
+flex:1;
+}
+
+.about-text h2{
+font-size:40px;
+margin-bottom:20px;
+}
+
+.about-image{
+flex:1;
+}
+
+.about-image img{
+width:100%;
+border-radius:15px;
+box-shadow:0 10px 30px rgba(0,0,0,.2);
+}
+
+/* Services */
+
+.services{
+padding:80px 10%;
+background:#fff;
+text-align:center;
+}
+
+.services h2{
+font-size:40px;
+margin-bottom:50px;
+}
+
+.cards{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+gap:30px;
+}
+
+.card{
+background:white;
+padding:35px;
+border-radius:15px;
+box-shadow:0 10px 25px rgba(0,0,0,.1);
+transition:.4s;
+}
+
+.card:hover{
+transform:translateY(-10px);
+}
+
+.card i{
+font-size:45px;
+color:#d4af37;
+margin-bottom:20px;
+}
+
+/* Portfolio */
+
+.portfolio{
+padding:80px 10%;
+text-align:center;
+}
+
+.portfolio h2{
+font-size:40px;
+margin-bottom:40px;
+}
+
+.gallery{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+gap:20px;
+}
+
+.gallery img{
+width:100%;
+height:250px;
+object-fit:cover;
+border-radius:12px;
+transition:.4s;
+}
+
+.gallery img:hover{
+transform:scale(1.05);
+}
+
+/* Testimonial */
+
+.testimonial{
+padding:80px 10%;
+background:#333;
+color:white;
+text-align:center;
+}
+
+.test-box{
+max-width:700px;
+margin:auto;
+}
+
+.test-box p{
+font-size:22px;
+font-style:italic;
+margin-bottom:20px;
+}
+
+/* Contact */
+
+.contact{
+padding:80px 10%;
+text-align:center;
+}
+
+.contact h2{
+font-size:40px;
+margin-bottom:30px;
+}
+
+form{
+max-width:600px;
+margin:auto;
+display:flex;
+flex-direction:column;
+}
+
+input,
+textarea{
+padding:15px;
+margin-bottom:20px;
+border:1px solid #ccc;
+border-radius:10px;
+font-size:16px;
+}
+
+textarea{
+height:150px;
+resize:none;
+}
+
+button{
+padding:15px;
+border:none;
+background:#d4af37;
+color:white;
+font-size:18px;
+cursor:pointer;
+border-radius:30px;
+transition:.3s;
+}
+
+button:hover{
+background:#333;
+}
+
+/* Footer */
+
+footer{
+background:#111;
+color:white;
+padding:40px;
+text-align:center;
+}
+
+.social i{
+font-size:25px;
+margin:15px;
+cursor:pointer;
+transition:.3s;
+}
+
+.social i:hover{
+color:#d4af37;
+}
+
+/* Responsive */
+
+@media(max-width:768px){
+
+nav{
+padding:20px;
+flex-direction:column;
+}
+
+nav ul{
+margin-top:15px;
+}
+
+.hero-content h1{
+font-size:42px;
+}
+
+.container{
+flex-direction:column;
+text-align:center;
+}
+
+}
